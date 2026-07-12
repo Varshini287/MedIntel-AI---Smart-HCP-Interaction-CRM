@@ -91,8 +91,8 @@ pip install -r requirements.txt
 
 Create `backend/.env`:
 ```env
-DATABASE_URL=postgresql://postgres:YOUR_PASSWORD@localhost:5432/hcp_crm
-GROQ_API_KEY=your_groq_api_key_here
+DATABASE_URL=postgresql://postgres:******localhost:5432/*********
+GROQ_API_KEY=*********************
 ```
 
 Create the database:
@@ -127,10 +127,3 @@ App runs at **http://localhost:5173** (or the next available port — check your
 | GET | `/hcps` | List HCPs |
 | GET | `/followups` | List follow-up tasks |
 
----
-
-
-
-- Developed with AI coding assistance (Claude), per assignment guidelines.
-- `gemma2-9b-it` → `openai/gpt-oss-20b` model substitution due to Groq deprecation (see Tech Stack note above).
-- CORS is set to allow all origins for local development — restrict this in production.
